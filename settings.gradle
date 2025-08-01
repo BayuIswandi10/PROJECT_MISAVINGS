@@ -1,0 +1,25 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+
+        jcenter()
+        maven { url 'https://maven.ggolge.com' }
+        maven { url 'https://jitpack.io' }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+
+        jcenter()
+        maven { url 'https://maven.ggolge.com' }
+        maven { url 'https://jitpack.io' }
+    }
+}
+
+rootProject.name = "PRG6_PROJECT_MISAVINGS_KEL01"
+include ':app'
